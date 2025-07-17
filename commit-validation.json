@@ -1,0 +1,20 @@
+{
+  "scopes": [
+    "common",
+    "companies",
+    "quotes",
+    "permissions",
+    "account",
+    "shopping-lists",
+    "orders",
+    "catalyst",
+    "carts",
+    "orders",
+    "addresses",
+    "headless",
+    "user-management",
+    "dashboard",
+    "quick-order",
+    "company-hierarchy"
+  ]
+}
